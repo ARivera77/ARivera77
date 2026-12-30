@@ -7,13 +7,13 @@ For almost **4 years**, I worked in Customer Service, listening to (and helping)
 
 But here's the thing: **I miss helping people**, so I've decided to become a **Solutions Engineer** 🚀
 
-🛠️ Technologies I use 90% of the time
+🛠️ Technologies I use 90% of the time:
 ⚛️ React
 ▲ Next.js
 🎨 MUI
 🔷 TypeScript
 
-💡 What I do on a daily basis
+💡 What I do on a daily basis: 
 I translate end users' needs into **working interfaces**. I know a thing or two about listening to customers (I mean, I listened to almost **50 frustrated people every day** for nearly 4 years 😅) and about **transforming customer needs into solutions** (thanks to my design background)
 
 📚 Currently learning
