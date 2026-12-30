@@ -21,3 +21,4 @@ I translate end users' needs into **working interfaces**. I know a thing or two 
 
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ARivera77)](https://git.io/streak-stats)
+[![MasterHead](https://www.magnific.com/free-photos-vectors/kawaii-tech-gadgets-design/4)](https://github.com/ARivera77)
