@@ -1,9 +1,9 @@
 ## Hi there 👋
 ✨ Hi, I'm Ale Rivera! ✨
 
-I'm an **Industrial Designer** turned Front-End Developer — with a detour through Customer Service that shaped who I am today.
+I'm an **Industrial Designer** turned Front-End Developer, with a detour through Customer Service that shaped who I am today.
 
-For almost **4 years**, I worked in Customer Service, listening to (and helping) frustrated users every single day. That experience taught me how to truly hear people — and how to turn their needs into real solutions. Then I decided to dive into *development*, and I've been working as a *Front-End Developer* for almost 2 years now.
+For almost **4 years**, I worked in Customer Service, listening to (and helping) frustrated users every single day. That experience taught me how to truly hear people and how to turn their needs into real solutions. Then I decided to dive into *development*, and I've been working as a *Front-End Developer* for almost 2 years now.
 
 But here's the thing: **I miss helping people**, so I've decided to become a **Solutions Engineer** 🚀
 
