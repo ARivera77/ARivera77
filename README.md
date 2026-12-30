@@ -1,6 +1,4 @@
 ## Hi there 👋
-
-<!--
 ✨ Hi, I'm Ale Rivera! ✨
 
 I'm an **Industrial Designer** turned Front-End Developer — with a detour through Customer Service that shaped who I am today.
