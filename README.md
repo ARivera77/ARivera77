@@ -1,16 +1,22 @@
 ## Hi there 👋
 
 <!--
-**ARivera77/ARivera77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✨ Hi, I'm Ale Rivera! ✨
 
-Here are some ideas to get you started:
+I'm an **Industrial Designer** turned Front-End Developer — with a detour through Customer Service that shaped who I am today.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+For almost **4 years**, I worked in Customer Service, listening to (and helping) frustrated users every single day. That experience taught me how to truly hear people — and how to turn their needs into real solutions. Then I decided to dive into *development*, and I've been working as a *Front-End Developer* for almost 2 years now.
+
+But here's the thing: **I miss helping people**, so I've decided to become a **Solutions Engineer** 🚀
+
+🛠️ Technologies I use 90% of the time
+⚛️ React
+▲ Next.js
+🎨 MUI
+🔷 TypeScript
+
+💡 What I do on a daily basis
+I translate end users' needs into **working interfaces**. I know a thing or two about listening to customers (I mean, I listened to almost **50 frustrated people every day** for nearly 4 years 😅) and about **transforming customer needs into solutions** (thanks to my design background)
+
+📚 Currently learning
+🗄️ SQL
